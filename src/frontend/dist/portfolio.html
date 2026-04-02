@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — NexaCore Case Studies & Projects</title>
+  <meta name="description" content="Explore NexaCore's portfolio of award-winning digital projects across fintech, e-commerce, healthcare, SaaS, and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+
+  <div id="page-loader" class="page-loader">
+    <div class="loader-inner">
+      <div class="loader-logo">N<span>C</span></div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="./index.html" class="nav-logo">
+        <img src="./assets/generated/logo-mark.dim_200x200.png" alt="NexaCore Logo" class="logo-img" />
+        <span class="logo-text">Nexa<span class="logo-accent">Core</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="./index.html" class="nav-link">Home</a></li>
+        <li><a href="./about.html" class="nav-link">About</a></li>
+        <li><a href="./services.html" class="nav-link">Services</a></li>
+        <li><a href="./portfolio.html" class="nav-link active">Portfolio</a></li>
+        <li><a href="./pricing.html" class="nav-link">Pricing</a></li>
+        <li><a href="./blog.html" class="nav-link">Blog</a></li>
+        <li><a href="./contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="./contact.html" class="btn btn-primary nav-cta">Get Started</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-overlay"></div>
+    <div class="container">
+      <div class="page-hero-content" data-reveal>
+        <span class="section-tag">Our Work</span>
+        <h1>500+ Projects.<br /><span class="gradient-text">Countless Success Stories.</span></h1>
+        <p>Every project in our portfolio represents a unique challenge solved, a business transformed, and a user experience elevated. Browse our work and discover what's possible when technical excellence meets creative vision.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Case Study -->
+  <section class="section featured-case-study">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Featured Case Study</span>
+        <h2 class="section-title">Meridian Banking Platform:<br />A Complete Digital Transformation</h2>
+      </div>
+      <div class="case-study-featured glass-card" data-reveal>
+        <div class="case-study-img">
+          <img src="./assets/generated/portfolio-mockup.dim_800x500.png" alt="Meridian Banking Platform" />
+        </div>
+        <div class="case-study-content">
+          <div class="case-study-meta">
+            <span class="cs-tag">FinTech</span>
+            <span class="cs-tag">Web Application</span>
+            <span class="cs-tag">Mobile App</span>
+          </div>
+          <h3>The Challenge</h3>
+          <p>Meridian Financial Group, one of the largest regional banks in the United States with over 2 million customers, was struggling with a digital banking platform that had been built in 2012 and had not kept pace with customer expectations or competitive offerings. Customer satisfaction scores were declining, mobile adoption was stagnant at 23%, and the bank was losing younger customers to digital-native competitors.</p>
+          <h3>Our Solution</h3>
+          <p>NexaCore was engaged to completely reimagine Meridian's digital banking experience. We began with an extensive research phase — conducting 200+ user interviews, analyzing behavioral data from the existing platform, and benchmarking against the best digital banking experiences globally. The insights from this research informed a complete redesign of the information architecture, user flows, and visual design.</p>
+          <p>On the technical side, we built a new React-based web application and React Native mobile app that connected to Meridian's existing core banking systems via a new API layer we designed and built. The new architecture was cloud-native, built on AWS, and designed to scale to 10x the current user base without performance degradation.</p>
+          <div class="case-study-results">
+            <div class="result-item">
+              <span class="result-number">340%</span>
+              <span class="result-label">Increase in mobile engagement</span>
+            </div>
+            <div class="result-item">
+              <span class="result-number">287%</span>
+              <span class="result-label">Improvement in conversion rate</span>
+            </div>
+            <div class="result-item">
+              <span class="result-number">67%</span>
+              <span class="result-label">Reduction in support tickets</span>
+            </div>
+            <div class="result-item">
+              <span class="result-number">4.8★</span>
+              <span class="result-label">App Store rating (from 2.9)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Filter & Grid -->
+  <section class="section portfolio-grid-section">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">All Projects</span>
+        <h2 class="section-title">Explore Our Complete Portfolio</h2>
+      </div>
+      <div class="portfolio-filters" data-reveal>
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="web">Web Apps</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="ai">AI & Data</button>
+        <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+      </div>
+      <div class="portfolio-grid" id="portfolio-grid">
+
+        <div class="portfolio-item glass-card" data-category="web" data-reveal>
+          <div class="portfolio-item-img">
+            <img src="./assets/generated/portfolio-mockup.dim_800x500.png" alt="Meridian Banking" />
+          </div>
+          <div class="portfolio-item-body">
+            <div class="portfolio-item-meta">
+              <span class="pi-tag">Web App</span>
+              <span class="pi-tag">FinTech</span>
+            </div>
+            <h3>Meridian Banking Platform</h3>
+            <p>Complete digital banking overhaul for 2M+ users. Delivered 340% increase in mobile engagement and 287% improvement in conversion rate.</p>
+            <div class="portfolio-item-results">
+              <span>+340% Engagement</span>
+              <span>4.8★ Rating</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item glass-card" data-category="mobile" data-reveal>
+          <div class="portfolio-item-img">
+            <img src="./assets/generated/portfolio-mockup.dim_800x500.png" alt="Apex Commerce" />
+          </div>
+          <div class="portfolio-item-body">
+            <div class="portfolio-item-meta">
+              <span class="pi-tag">Mobile App</span>
+              <span class="pi-tag">E-Commerce</span>
+            </div>
+            <h3>Apex Commerce Suite</h3>
+            <p>Cross-platform mobile commerce app with AI-powered product recommendations. 500K+ downloads in first year, 180% revenue growth for client.</p>
+            <div class="portfolio-item-results">
+              <span>500K+ Downloads</span>
+              <span>+180% Revenue</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item glass-card" data-category="ai" data-reveal>
+          <div class="portfolio-item-img">
+            <img src="./assets/generated/portfolio-mockup.dim_800x500.png" alt="Quantum Analytics" />
+          </div>
+          <div class="portfolio-item-body">
+            <div class="portfolio-item-meta">
+              <span class="pi-tag">SaaS</span>
+              <span class="pi-tag">Analytics</span>
+            </div>
+            <h3>Quantum Analytics Dashboard</h3>
+            <p>Real-time data visualization platform processing 50M+ events daily. Sub-100ms query latency, serving 300+ enterprise clients globally.</p>
+            <div class="portfolio-item-results">
+              <span>50M+ Events/Day</span>
+              <span>300+ Clients</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item glass-card" data-category="design" data-reveal>
+          <div class="portfolio-item-img">
+            <img src="./assets/generated/portfolio-mockup.dim_800x500.png" alt="Solaris Brand" />
+          </div>
+          <div class="portfolio-item-body">
+            <div class="portfolio-item-meta">
+              <span class="pi-tag">Brand Identity</span>
+              <span class="pi-tag">Design System</span>
+            </div>
+            <h3>Solaris Corp Rebrand</h3>
+            <p>Complete brand identity overhaul and design system for a global energy company. Unified visual language across 40+ digital touchpoints in 15 countries.</p>
+            <div class="portfolio-item-results">
+              <span>40+ Touchpoints</span>
+              <span>15 Countries</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item glass-card" data-category="ecommerce" data-reveal>
+          <div class="portfolio-item-img">
+            <img src="./assets/generated/portfolio-mockup.dim_800x500.png" alt="Vertex Shop" />
+          </div>
+          <div class="portfolio-item-body">
+            <div class="portfolio-item-meta">
+              <span class="pi-tag">E-Commerce</span>
+              <span class="pi-tag">Web App</span>
+            </div>
+            <h3>Vertex Premium Marketplace</h3>
+            <p>High-performance luxury goods marketplace handling $50M+ in annual transactions. 99.99% uptime, sub-2s load times globally via CDN optimization.</p>
+            <div class="portfolio-item-results">
+              <span>$50M+ GMV</span>
+              <span>99.99% Uptime</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item glass-card" data-category="ai" data-reveal>
+          <div class="portfolio-item-img">
+            <img src="./assets/generated/portfolio-mockup.dim_800x500.png" alt="TechVault AI" />
+          </div>
+          <div class="portfolio-item-body">
+            <div class="portfolio-item-meta">
+              <span class="pi-tag">AI Integration</span>
+              <span class="pi-tag">Enterprise</span>
+            </div>
+            <h3>TechVault AI Customer Service</h3>
+            <p>AI-powered customer service platform automating 70% of inquiries. Satisfaction rate exceeds human agents, ROI realized within 4 months of deployment.</p>
+            <div class="portfolio-item-results">
+              <span>70% Automation</span>
+              <span>4-Month ROI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item glass-card" data-category="web" data-reveal>
+          <div class="portfolio-item-img">
+            <img src="./assets/generated/portfolio-mockup.dim_800x500.png" alt="HealthBridge" />
+          </div>
+          <div class="portfolio-item-body">
+            <div class="portfolio-item-meta">
+              <span class="pi-tag">Web App</span>
+              <span class="pi-tag">Healthcare</span>
+            </div>
+            <h3>HealthBridge Telemedicine Platform</h3>
+            <p>HIPAA-compliant telemedicine platform connecting 50,000+ patients with 2,000+ healthcare providers. Reduced appointment wait times by 78%.</p>
+            <div class="portfolio-item-results">
+              <span>50K+ Patients</span>
+              <span>-78% Wait Time</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item glass-card" data-category="mobile" data-reveal>
+          <div class="portfolio-item-img">
+            <img src="./assets/generated/portfolio-mockup.dim_800x500.png" alt="FitFlow App" />
+          </div>
+          <div class="portfolio-item-body">
+            <div class="portfolio-item-meta">
+              <span class="pi-tag">Mobile App</span>
+              <span class="pi-tag">Health & Fitness</span>
+            </div>
+            <h3>FitFlow Wellness App</h3>
+            <p>AI-personalized fitness and nutrition app with 1.2M active users. Featured by Apple as App of the Day, maintaining 4.9★ rating across 80,000+ reviews.</p>
+            <div class="portfolio-item-results">
+              <span>1.2M Users</span>
+              <span>4.9★ Rating</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item glass-card" data-category="design" data-reveal>
+          <div class="portfolio-item-img">
+            <img src="./assets/generated/portfolio-mockup.dim_800x500.png" alt="Luminary SaaS" />
+          </div>
+          <div class="portfolio-item-body">
+            <div class="portfolio-item-meta">
+              <span class="pi-tag">SaaS Design</span>
+              <span class="pi-tag">UX Research</span>
+            </div>
+            <h3>Luminary Project Management Suite</h3>
+            <p>Complete UX overhaul of enterprise project management SaaS. Reduced onboarding time by 65%, increased feature adoption by 120%, NPS improved from 32 to 71.</p>
+            <div class="portfolio-item-results">
+              <span>-65% Onboarding</span>
+              <span>NPS: 32→71</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Logos -->
+  <section class="section client-logos-section">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Our Clients</span>
+        <h2 class="section-title">Trusted by Industry Leaders</h2>
+      </div>
+      <div class="client-logos-grid" data-reveal>
+        <div class="client-logo glass-card">Meridian Financial</div>
+        <div class="client-logo glass-card">Apex Commerce</div>
+        <div class="client-logo glass-card">Quantum Labs</div>
+        <div class="client-logo glass-card">Solaris Corp</div>
+        <div class="client-logo glass-card">TechVault Inc.</div>
+        <div class="client-logo glass-card">Vertex Systems</div>
+        <div class="client-logo glass-card">HealthBridge</div>
+        <div class="client-logo glass-card">Luminary HQ</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section cta-section">
+    <div class="container">
+      <div class="cta-card glass-card" data-reveal>
+        <div class="cta-content">
+          <span class="section-tag">Your Project Next?</span>
+          <h2>Let's Add Your Success Story<br /><span class="gradient-text">to Our Portfolio</span></h2>
+          <p>Every project in our portfolio started with a conversation. Tell us about your vision, your challenges, and your goals — and let's explore how NexaCore can help you achieve results that exceed your expectations.</p>
+          <div class="cta-actions">
+            <a href="./contact.html" class="btn btn-primary btn-lg">Start Your Project</a>
+            <a href="./pricing.html" class="btn btn-ghost btn-lg">View Pricing</a>
+          </div>
+        </div>
+        <div class="cta-visual">
+          <div class="cta-orb cta-orb-1"></div>
+          <div class="cta-orb cta-orb-2"></div>
+          <div class="cta-orb cta-orb-3"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="./index.html" class="nav-logo">
+            <img src="./assets/generated/logo-mark.dim_200x200.png" alt="NexaCore" class="logo-img" />
+            <span class="logo-text">Nexa<span class="logo-accent">Core</span></span>
+          </a>
+          <p>We are a premium digital agency crafting transformative digital experiences for forward-thinking brands. Innovation, excellence, and measurable results — that's the NexaCore promise.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Twitter/X" class="social-link">𝕏</a>
+            <a href="#" aria-label="LinkedIn" class="social-link">in</a>
+            <a href="#" aria-label="GitHub" class="social-link">GH</a>
+            <a href="#" aria-label="Dribbble" class="social-link">Dr</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./services.html">Services</a></li>
+            <li><a href="./portfolio.html">Portfolio</a></li>
+            <li><a href="./pricing.html">Pricing</a></li>
+            <li><a href="./blog.html">Blog</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="./services.html">Web Development</a></li>
+            <li><a href="./services.html">Mobile Applications</a></li>
+            <li><a href="./services.html">UI/UX Design</a></li>
+            <li><a href="./services.html">Cloud Solutions</a></li>
+            <li><a href="./services.html">AI Integration</a></li>
+            <li><a href="./services.html">Digital Marketing</a></li>
+            <li><a href="./services.html">Cybersecurity</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Subscribe to our newsletter for the latest insights on technology, design, and digital strategy.</p>
+          <form class="newsletter-form" id="footer-newsletter">
+            <input type="email" placeholder="Enter your email address" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <div class="footer-contact-info">
+            <p>📍 350 Fifth Avenue, New York, NY 10118</p>
+            <p>📞 +1 (212) 555-0190</p>
+            <p>✉️ hello@nexacore.io</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="footer-year"></span> NexaCore Digital Agency. All rights reserved.</p>
+        <p class="footer-attribution">Built with <span class="heart">♥</span> using <a href="https://caffeine.ai/?utm_source=Caffeine-footer&utm_medium=referral&utm_content=nexacore-digital-agency" target="_blank" rel="noopener">caffeine.ai</a></p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>

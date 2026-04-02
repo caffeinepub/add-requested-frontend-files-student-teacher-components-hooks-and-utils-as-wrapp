@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaCore — Premium Digital Agency</title>
+  <meta name="description" content="NexaCore is a premium digital agency specializing in web development, mobile apps, UI/UX design, cloud solutions, AI integration, and digital marketing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div id="page-loader" class="page-loader">
+    <div class="loader-inner">
+      <div class="loader-logo">N<span>C</span></div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="./index.html" class="nav-logo">
+        <img src="./assets/generated/logo-mark.dim_200x200.png" alt="NexaCore Logo" class="logo-img" />
+        <span class="logo-text">Nexa<span class="logo-accent">Core</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="./index.html" class="nav-link active">Home</a></li>
+        <li><a href="./about.html" class="nav-link">About</a></li>
+        <li><a href="./services.html" class="nav-link">Services</a></li>
+        <li><a href="./portfolio.html" class="nav-link">Portfolio</a></li>
+        <li><a href="./pricing.html" class="nav-link">Pricing</a></li>
+        <li><a href="./blog.html" class="nav-link">Blog</a></li>
+        <li><a href="./contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="./contact.html" class="btn btn-primary nav-cta">Get Started</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" style="background-image: url('./assets/generated/hero-bg.dim_1920x1080.png');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="hero-particles"></div>
+    <div class="container hero-content">
+      <div class="hero-badge" data-reveal>
+        <span class="badge-dot"></span>
+        Award-Winning Digital Agency · Est. 2015
+      </div>
+      <h1 class="hero-title" data-reveal>
+        We Build Digital<br />
+        <span class="gradient-text">Experiences That</span><br />
+        <span class="hero-title-outline">Inspire & Convert</span>
+      </h1>
+      <p class="hero-subtitle" data-reveal>
+        NexaCore is a full-service digital agency crafting transformative web experiences, 
+        intelligent mobile applications, and data-driven marketing strategies for forward-thinking 
+        brands across the globe. We don't just build products — we architect digital futures.
+      </p>
+      <div class="hero-actions" data-reveal>
+        <a href="./portfolio.html" class="btn btn-primary btn-lg">
+          <span>View Our Work</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="./contact.html" class="btn btn-ghost btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          <span>Start a Project</span>
+        </a>
+      </div>
+      <div class="hero-stats" data-reveal>
+        <div class="hero-stat">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">Projects Delivered</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-number">98%</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-number">40+</span>
+          <span class="stat-label">Industry Awards</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- Trusted By Section -->
+  <section class="trusted-by">
+    <div class="container">
+      <p class="trusted-label" data-reveal>Trusted by industry leaders worldwide</p>
+      <div class="trusted-logos" data-reveal>
+        <div class="trusted-logo">TechVault Inc.</div>
+        <div class="trusted-logo">Meridian Group</div>
+        <div class="trusted-logo">Apex Dynamics</div>
+        <div class="trusted-logo">Solaris Corp</div>
+        <div class="trusted-logo">Quantum Labs</div>
+        <div class="trusted-logo">Vertex Systems</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Overview -->
+  <section class="section services-overview" id="services">
+    <div class="blob-decoration" style="background-image: url('./assets/generated/blob-decoration.dim_800x800.png'); top: -200px; right: -300px;"></div>
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Comprehensive Digital Solutions<br />for the Modern Enterprise</h2>
+        <p class="section-subtitle">From concept to deployment, we deliver end-to-end digital solutions that drive measurable business outcomes. Our multidisciplinary team combines technical excellence with creative vision to build products that stand apart.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card glass-card" data-reveal>
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <h3>Web Development</h3>
+          <p>High-performance web applications built with cutting-edge technologies. From complex enterprise platforms to elegant marketing sites, we engineer digital experiences that scale.</p>
+          <a href="./services.html" class="service-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        <div class="service-card glass-card" data-reveal>
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+          </div>
+          <h3>Mobile Applications</h3>
+          <p>Native and cross-platform mobile apps that deliver exceptional user experiences. We build iOS and Android applications that users love and businesses rely on for critical operations.</p>
+          <a href="./services.html" class="service-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        <div class="service-card glass-card" data-reveal>
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>Human-centered design that converts visitors into loyal customers. Our design team crafts intuitive interfaces backed by user research, behavioral psychology, and aesthetic excellence.</p>
+          <a href="./services.html" class="service-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        <div class="service-card glass-card" data-reveal>
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+          </div>
+          <h3>Cloud Solutions</h3>
+          <p>Scalable cloud infrastructure and DevOps practices that keep your applications running at peak performance. We architect, migrate, and optimize cloud environments for maximum efficiency.</p>
+          <a href="./services.html" class="service-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        <div class="service-card glass-card" data-reveal>
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 1 1 7.072 0l-.548.547A3.374 3.374 0 0 0 14 18.469V19a2 2 0 1 1-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+          </div>
+          <h3>AI Integration</h3>
+          <p>Harness the power of artificial intelligence to automate workflows, personalize experiences, and unlock insights from your data. We integrate cutting-edge AI/ML solutions into your existing systems.</p>
+          <a href="./services.html" class="service-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        <div class="service-card glass-card" data-reveal>
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3>Digital Marketing</h3>
+          <p>Data-driven marketing strategies that amplify your brand's reach and drive qualified leads. From SEO and content marketing to paid campaigns and social media, we grow your digital presence.</p>
+          <a href="./services.html" class="service-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <div class="section-cta" data-reveal>
+        <a href="./services.html" class="btn btn-outline btn-lg">Explore All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Counters Section -->
+  <section class="section counters-section">
+    <div class="container">
+      <div class="counters-grid">
+        <div class="counter-item" data-reveal>
+          <span class="counter-number" data-target="500">0</span>
+          <span class="counter-suffix">+</span>
+          <p class="counter-label">Projects Delivered</p>
+          <span class="counter-desc">Across 30+ countries and 15 industries</span>
+        </div>
+        <div class="counter-item" data-reveal>
+          <span class="counter-number" data-target="250">0</span>
+          <span class="counter-suffix">+</span>
+          <p class="counter-label">Happy Clients</p>
+          <span class="counter-desc">From startups to Fortune 500 companies</span>
+        </div>
+        <div class="counter-item" data-reveal>
+          <span class="counter-number" data-target="40">0</span>
+          <span class="counter-suffix">+</span>
+          <p class="counter-label">Industry Awards</p>
+          <span class="counter-desc">Including Awwwards, CSS Design Awards</span>
+        </div>
+        <div class="counter-item" data-reveal>
+          <span class="counter-number" data-target="10">0</span>
+          <span class="counter-suffix">+</span>
+          <p class="counter-label">Years of Excellence</p>
+          <span class="counter-desc">Building digital products since 2015</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Work -->
+  <section class="section featured-work">
+    <div class="blob-decoration" style="background-image: url('./assets/generated/blob-decoration.dim_800x800.png'); bottom: -200px; left: -300px; opacity: 0.4;"></div>
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Featured Work</span>
+        <h2 class="section-title">Projects That Define<br />Our Craft</h2>
+        <p class="section-subtitle">A curated selection of our most impactful work — each project a testament to our commitment to excellence, innovation, and measurable results.</p>
+      </div>
+      <div class="portfolio-grid-home">
+        <div class="portfolio-card-home featured" data-reveal>
+          <div class="portfolio-img-wrap">
+            <img src="./assets/generated/portfolio-mockup.dim_800x500.png" alt="FinTech Platform" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-tag">Web App · FinTech</span>
+              <h3>Meridian Banking Platform</h3>
+              <p>Complete digital banking overhaul serving 2M+ users with 340% increase in mobile engagement.</p>
+              <a href="./portfolio.html" class="btn btn-primary btn-sm">View Case Study</a>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-card-home" data-reveal>
+          <div class="portfolio-img-wrap">
+            <img src="./assets/generated/portfolio-mockup.dim_800x500.png" alt="E-Commerce Platform" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-tag">Mobile App · Retail</span>
+              <h3>Apex Commerce Suite</h3>
+              <p>Cross-platform mobile commerce app with AI-powered recommendations driving 180% revenue growth.</p>
+              <a href="./portfolio.html" class="btn btn-primary btn-sm">View Case Study</a>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-card-home" data-reveal>
+          <div class="portfolio-img-wrap">
+            <img src="./assets/generated/portfolio-mockup.dim_800x500.png" alt="SaaS Dashboard" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-tag">SaaS · Analytics</span>
+              <h3>Quantum Analytics Dashboard</h3>
+              <p>Real-time data visualization platform processing 50M+ events daily with sub-100ms latency.</p>
+              <a href="./portfolio.html" class="btn btn-primary btn-sm">View Case Study</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="section-cta" data-reveal>
+        <a href="./portfolio.html" class="btn btn-outline btn-lg">View All Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Client Stories</span>
+        <h2 class="section-title">What Our Clients<br />Say About Us</h2>
+      </div>
+      <div class="testimonials-slider-wrap" data-reveal>
+        <div class="testimonials-slider" id="testimonials-slider">
+          <div class="testimonial-slide">
+            <div class="testimonial-card glass-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <blockquote>"NexaCore completely transformed our digital presence. Their team's technical expertise combined with their deep understanding of user behavior resulted in a platform that exceeded every KPI we set. Our conversion rate increased by 287% within the first quarter post-launch. I cannot recommend them highly enough."</blockquote>
+              <div class="testimonial-author">
+                <img src="./assets/generated/avatar-placeholder.dim_400x400.png" alt="Sarah Mitchell" />
+                <div>
+                  <strong>Sarah Mitchell</strong>
+                  <span>Chief Digital Officer, Meridian Financial Group</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card glass-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <blockquote>"Working with NexaCore was a game-changing experience for our startup. They didn't just build our product — they became strategic partners who challenged our assumptions and pushed us toward better solutions. The mobile app they delivered has been featured in the App Store and has over 500,000 downloads in its first year."</blockquote>
+              <div class="testimonial-author">
+                <img src="./assets/generated/avatar-placeholder.dim_400x400.png" alt="James Chen" />
+                <div>
+                  <strong>James Chen</strong>
+                  <span>CEO & Co-Founder, Apex Commerce</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card glass-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <blockquote>"The NexaCore team's approach to our cloud migration was methodical, transparent, and ultimately flawless. They migrated our entire infrastructure with zero downtime, reduced our operational costs by 45%, and implemented monitoring systems that give us unprecedented visibility into our platform's health. Truly world-class engineers."</blockquote>
+              <div class="testimonial-author">
+                <img src="./assets/generated/avatar-placeholder.dim_400x400.png" alt="Elena Rodriguez" />
+                <div>
+                  <strong>Elena Rodriguez</strong>
+                  <span>VP of Engineering, Quantum Labs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card glass-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <blockquote>"NexaCore's AI integration work has fundamentally changed how we operate. Their machine learning models now handle 70% of our customer service inquiries automatically, with a satisfaction rate that actually exceeds our human agents. The ROI on this project was realized within 4 months of deployment."</blockquote>
+              <div class="testimonial-author">
+                <img src="./assets/generated/avatar-placeholder.dim_400x400.png" alt="Marcus Thompson" />
+                <div>
+                  <strong>Marcus Thompson</strong>
+                  <span>Director of Innovation, TechVault Inc.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn slider-prev" id="slider-prev" aria-label="Previous testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          </button>
+          <div class="slider-dots" id="slider-dots"></div>
+          <button class="slider-btn slider-next" id="slider-next" aria-label="Next testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Preview Section -->
+  <section class="section blog-preview">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Insights & Ideas</span>
+        <h2 class="section-title">Latest from Our<br />Knowledge Hub</h2>
+        <p class="section-subtitle">Stay ahead of the curve with expert insights on technology, design, and digital strategy from the NexaCore team.</p>
+      </div>
+      <div class="blog-grid-home">
+        <article class="blog-card glass-card" data-reveal>
+          <div class="blog-card-img">
+            <img src="./assets/generated/card-texture.dim_600x400.png" alt="AI in Web Development" />
+            <span class="blog-tag">AI & Technology</span>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <span>Feb 18, 2026</span>
+              <span>·</span>
+              <span>8 min read</span>
+            </div>
+            <h3>How AI is Reshaping the Future of Web Development in 2026</h3>
+            <p>Artificial intelligence is no longer a futuristic concept — it's actively transforming how we build, test, and optimize web applications. From AI-powered code generation to intelligent UX personalization, discover how forward-thinking agencies are leveraging these tools to deliver better products faster.</p>
+            <a href="./blog.html" class="blog-read-more">Read Article <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </div>
+        </article>
+        <article class="blog-card glass-card" data-reveal>
+          <div class="blog-card-img">
+            <img src="./assets/generated/card-texture.dim_600x400.png" alt="Design Systems" />
+            <span class="blog-tag">Design</span>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <span>Feb 12, 2026</span>
+              <span>·</span>
+              <span>6 min read</span>
+            </div>
+            <h3>Building Scalable Design Systems: Lessons from 10 Years of Agency Work</h3>
+            <p>A robust design system is the foundation of every successful digital product. After a decade of building design systems for companies ranging from early-stage startups to global enterprises, we've distilled the principles and practices that separate good systems from great ones.</p>
+            <a href="./blog.html" class="blog-read-more">Read Article <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </div>
+        </article>
+        <article class="blog-card glass-card" data-reveal>
+          <div class="blog-card-img">
+            <img src="./assets/generated/card-texture.dim_600x400.png" alt="Cloud Architecture" />
+            <span class="blog-tag">Cloud & DevOps</span>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <span>Feb 5, 2026</span>
+              <span>·</span>
+              <span>10 min read</span>
+            </div>
+            <h3>The Complete Guide to Cloud-Native Architecture for High-Growth Startups</h3>
+            <p>Choosing the right cloud architecture from day one can mean the difference between scaling smoothly to millions of users and facing catastrophic downtime at your most critical moment. This comprehensive guide walks through the architectural decisions that matter most for high-growth companies.</p>
+            <a href="./blog.html" class="blog-read-more">Read Article <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </div>
+        </article>
+      </div>
+      <div class="section-cta" data-reveal>
+        <a href="./blog.html" class="btn btn-outline btn-lg">Read All Articles</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section cta-section">
+    <div class="container">
+      <div class="cta-card glass-card" data-reveal>
+        <div class="cta-content">
+          <span class="section-tag">Ready to Start?</span>
+          <h2>Let's Build Something<br /><span class="gradient-text">Extraordinary Together</span></h2>
+          <p>Whether you're launching a new product, scaling an existing platform, or reimagining your digital strategy, NexaCore has the expertise, creativity, and dedication to make it happen. Let's start with a conversation.</p>
+          <div class="cta-actions">
+            <a href="./contact.html" class="btn btn-primary btn-lg">Schedule a Free Consultation</a>
+            <a href="./portfolio.html" class="btn btn-ghost btn-lg">See Our Work First</a>
+          </div>
+        </div>
+        <div class="cta-visual">
+          <div class="cta-orb cta-orb-1"></div>
+          <div class="cta-orb cta-orb-2"></div>
+          <div class="cta-orb cta-orb-3"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="./index.html" class="nav-logo">
+            <img src="./assets/generated/logo-mark.dim_200x200.png" alt="NexaCore" class="logo-img" />
+            <span class="logo-text">Nexa<span class="logo-accent">Core</span></span>
+          </a>
+          <p>We are a premium digital agency crafting transformative digital experiences for forward-thinking brands. Innovation, excellence, and measurable results — that's the NexaCore promise.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Twitter/X" class="social-link">𝕏</a>
+            <a href="#" aria-label="LinkedIn" class="social-link">in</a>
+            <a href="#" aria-label="GitHub" class="social-link">GH</a>
+            <a href="#" aria-label="Dribbble" class="social-link">Dr</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./services.html">Services</a></li>
+            <li><a href="./portfolio.html">Portfolio</a></li>
+            <li><a href="./pricing.html">Pricing</a></li>
+            <li><a href="./blog.html">Blog</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="./services.html">Web Development</a></li>
+            <li><a href="./services.html">Mobile Applications</a></li>
+            <li><a href="./services.html">UI/UX Design</a></li>
+            <li><a href="./services.html">Cloud Solutions</a></li>
+            <li><a href="./services.html">AI Integration</a></li>
+            <li><a href="./services.html">Digital Marketing</a></li>
+            <li><a href="./services.html">Cybersecurity</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Subscribe to our newsletter for the latest insights on technology, design, and digital strategy.</p>
+          <form class="newsletter-form" id="footer-newsletter">
+            <input type="email" placeholder="Enter your email address" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <div class="footer-contact-info">
+            <p>📍 350 Fifth Avenue, New York, NY 10118</p>
+            <p>📞 +1 (212) 555-0190</p>
+            <p>✉️ hello@nexacore.io</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="footer-year"></span> NexaCore Digital Agency. All rights reserved.</p>
+        <p class="footer-attribution">Built with <span class="heart">♥</span> using <a href="https://caffeine.ai/?utm_source=Caffeine-footer&utm_medium=referral&utm_content=nexacore-digital-agency" target="_blank" rel="noopener">caffeine.ai</a></p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
